@@ -1,3 +1,4 @@
 {
-  "monarch": { "url": "https://api.monarch.com/mcp" }
+  "monarch": { "url": "https://api.monarch.com/mcp" },
+  "firecrawl": { "url": "https://mcp.firecrawl.dev/v2/mcp-oauth" }
 }

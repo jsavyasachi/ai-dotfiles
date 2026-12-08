@@ -81,6 +81,8 @@ test_fresh_install() {
     '{"type":"remote","url":"https://api.monarch.com/mcp"}' "opencode monarch MCP missing"
   assert_eq "$(jq -r '.mcpServers.monarch.url' "$home_dir/.cursor/mcp.json")" \
     'https://api.monarch.com/mcp' "cursor monarch MCP missing"
+  assert_eq "$(jq -r '.mcpServers.firecrawl.url' "$home_dir/.cursor/mcp.json")" \
+    'https://mcp.firecrawl.dev/v2/mcp-oauth' "cursor firecrawl MCP missing"
   assert_eq "$(jq -r '.mcpServers.slack.url' "$home_dir/.cursor/mcp.json")" \
     'https://mcp.slack.com/mcp' "cursor slack MCP lost"
   assert_file_contains "$home_dir/.config/opencode/opencode.json" '"model": "ollama/qwen2.5-coder:14b"'
