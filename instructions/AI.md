@@ -128,6 +128,7 @@ Minimum check:
 - **1Password CLI (`op`)**: installed, authed via desktop app integration (Touch ID). Use `op item get "<name>" --fields <field> --reveal` to fetch secrets. Prefer `--fields` over full-item dumps to keep responses small.
 - **Google Workspace CLI (`gws`)**: installed globally. Canonical tool for interacting with Gmail, Calendar, Drive, etc. Use `gws <service> <resource> <method> --params '...'` (e.g., `gws gmail users messages list --params '{"userId": "me"}'`). Outputs structured JSON. Use `gws schema <service.resource.method>` to introspect required parameters.
 - **Hugging Face CLI (`hf`)**: installed, authed (`hf auth login`). Canonical tool for Hub repos, Spaces, and Jobs (on-demand GPU compute billed per-minute). Use `hf jobs run --flavor <tier> --expose <port> ...` for ad-hoc GPU workloads; `hf jobs hardware` lists tiers/pricing. `setup.sh` keeps its `hf-cli` agent skill current on every run - see "Cross-agent config" below.
+- **Firecrawl CLI (`firecrawl`)**: web search, scrape, crawl and map. Installed per machine with `npm install -g firecrawl-cli` and `firecrawl setup core -g` (skills land in `~/.agents/skills`); authenticate once with `firecrawl login --browser`. The Firecrawl MCP server comes from `config/mcp-servers.json`.
 
 ## Decisions
 
