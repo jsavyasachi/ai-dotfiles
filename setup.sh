@@ -697,9 +697,11 @@ fi
 # above (it would `rm -rf` the real content next run, thinking it's a stray
 # duplicate). Remove any such symlink defensively after each install instead
 # of trying to prevent it (see DECISIONS.md 2026-08-10).
+# huggingface_hub 2.x removed `--claude`: `-g` now links the skill into
+# ~/.claude/skills itself (see DECISIONS.md 2026-12-10).
 
 if command -v hf &>/dev/null; then
-  if hf skills add -g --claude --force &>/dev/null; then
+  if hf skills add -g --force &>/dev/null; then
     rm -f "$DOTFILES_DIR/extensions/skills/hf-cli"
     HF_SKILL+=("hf-cli (Claude/Codex/Cursor/OpenCode)")
   else
