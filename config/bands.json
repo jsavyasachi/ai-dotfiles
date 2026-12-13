@@ -11,7 +11,7 @@
       "engineer": "mechanical or bounded change with an explicit spec"
     },
     "agy": {
-      "senior": "Gemini Pro-class: heaviest agy reasoning",
+      "senior": "heaviest agy reasoning",
       "engineer": "capable everyday agy work",
       "mid": "moderate, latency-sensitive work",
       "intern": "simple, well-specified work",
@@ -24,34 +24,34 @@
   "routes": {
     "balanced": {
       "codex": {
-        "distinguished": { "model": "gpt-6-astra",   "effort": "high"   },
-        "staff":         { "model": "gpt-6-sol",     "effort": "high"   },
-        "senior":        { "model": "gpt-5.6-terra", "effort": "medium" },
+        "distinguished": { "model": "gpt-6.2-astra",   "effort": "high"   },
+        "staff":         { "model": "gpt-6.2-sol",     "effort": "high"   },
+        "senior":        { "model": "gpt-6.1-terra", "effort": "medium" },
         "engineer":      { "model": "gpt-6-luna",    "effort": "low"    }
       },
       "agy": {
-        "senior":   { "model": "gemini-3.1-pro-high"   },
-        "engineer": { "model": "gemini-3.8-flash-high" },
-        "mid":      { "model": "gemini-3.7-flash-medium" },
-        "intern":   { "model": "gemini-3.6-flash-low"  },
-        "layman":   { "model": "gpt-oss-120b-medium"   }
+        "senior":   { "model": "gemini-4-hydrogen-xhigh"   },
+        "engineer": { "model": "gemini-4-hydrogen-high" },
+        "mid":      { "model": "gemini-4-hydrogen-medium" },
+        "intern":   { "model": "gemini-4-hydrogen-low"  },
+        "layman":   { "model": "gemini-4-hydrogen-low"   }
       }
     },
 
     "cost_first": {
       "codex": {
-        "distinguished": { "model": "gpt-6-astra",   "effort": "medium" },
-        "staff":         { "model": "gpt-6-sol",     "effort": "medium" },
-        "senior":        { "model": "gpt-5.6-terra", "effort": "low"    }
+        "distinguished": { "model": "gpt-6.2-astra",   "effort": "medium" },
+        "staff":         { "model": "gpt-6.2-sol",     "effort": "medium" },
+        "senior":        { "model": "gpt-6.1-terra", "effort": "low"    }
       }
     },
 
     "capability_first": {
       "codex": {
-        "distinguished": { "model": "gpt-6-astra",   "effort": "high" },
-        "staff":         { "model": "gpt-6-astra",   "effort": "high" },
-        "senior":        { "model": "gpt-6-sol",     "effort": "high" },
-        "engineer":      { "model": "gpt-5.6-terra", "effort": "medium" }
+        "distinguished": { "model": "gpt-6.2-astra",   "effort": "high" },
+        "staff":         { "model": "gpt-6.2-astra",   "effort": "high" },
+        "senior":        { "model": "gpt-6.2-sol",     "effort": "high" },
+        "engineer":      { "model": "gpt-6.1-terra", "effort": "medium" }
       }
     }
   }

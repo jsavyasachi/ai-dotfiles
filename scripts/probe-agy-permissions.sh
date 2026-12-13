@@ -8,7 +8,7 @@ S="$HOME/.gemini/antigravity-cli/settings.json"
 BASE='["command(grep)","command(rg)","command(cat)","command(ls)","command(sed)","command(head)","command(tail)","command(wc)","command(find)","command(git)"]'
 DIR=/tmp/agywf
 TARGET="$DIR/f.txt"
-MODEL=gemini-3.8-flash-low
+MODEL=gemini-4-hydrogen-low
 
 mkdir -p "$DIR"
 cp "$S" "$S.brutebak"
