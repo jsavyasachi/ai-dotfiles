@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
 
-  "_doc": "Capability-band -> model routing for delegated codex/agy work. A BAND is a capability requirement with a fixed acceptance bar (see `bands`). A STANCE selects a concrete (model, effort) that still MEETS that bar - cost_first trades effort/price down but never below the band's bar; capability_first buys headroom above it. `balanced` is the canonical band set: every band a caller may request MUST exist under routes.balanced, and other stances are sparse OVERRIDES that fall back to balanced per missing cell (never across bands). claude is intentionally absent - Claude subagent effort is static frontmatter with no per-call adapter, so claude routing is an orchestrator convention (see instructions/AI.md), not resolver-enforced. agy is a SEPARATE pod with its own bands; agy.senior does NOT equal codex/main `distinguished` - never silently translate across pods.",
+  "_doc": "Capability-band -> model routing for delegated codex/agy work. A BAND is a capability requirement with a fixed acceptance bar (see `bands`). A STANCE selects a concrete (model, effort) that still MEETS that bar - cost_first trades effort/price down but never below the band's bar; capability_first buys headroom above it. `balanced` is the canonical band set: every band a caller may request MUST exist under routes.balanced, and other stances are sparse OVERRIDES that fall back to balanced per missing cell (never across bands). Effort limits for codex in every stance: astra is medium or low, sol is high or medium. claude is intentionally absent - Claude subagent effort is static frontmatter with no per-call adapter, so claude routing is an orchestrator convention (see instructions/AI.md), not resolver-enforced. agy is a SEPARATE pod with its own bands; agy.senior does NOT equal codex/main `distinguished` - never silently translate across pods.",
 
   "bands": {
     "codex": {
@@ -24,7 +24,7 @@
   "routes": {
     "balanced": {
       "codex": {
-        "distinguished": { "model": "gpt-6.2-astra",   "effort": "high"   },
+        "distinguished": { "model": "gpt-6.2-astra",   "effort": "medium"   },
         "staff":         { "model": "gpt-6.2-sol",     "effort": "high"   },
         "senior":        { "model": "gpt-6.1-terra", "effort": "medium" },
         "engineer":      { "model": "gpt-6-luna",    "effort": "low"    }
@@ -40,7 +40,7 @@
 
     "cost_first": {
       "codex": {
-        "distinguished": { "model": "gpt-6.2-astra",   "effort": "medium" },
+        "distinguished": { "model": "gpt-6.2-astra",   "effort": "low" },
         "staff":         { "model": "gpt-6.2-sol",     "effort": "medium" },
         "senior":        { "model": "gpt-6.1-terra", "effort": "low"    }
       }
@@ -48,8 +48,8 @@
 
     "capability_first": {
       "codex": {
-        "distinguished": { "model": "gpt-6.2-astra",   "effort": "high" },
-        "staff":         { "model": "gpt-6.2-astra",   "effort": "high" },
+        "distinguished": { "model": "gpt-6.2-astra",   "effort": "medium" },
+        "staff":         { "model": "gpt-6.2-astra",   "effort": "medium" },
         "senior":        { "model": "gpt-6.2-sol",     "effort": "high" },
         "engineer":      { "model": "gpt-6.1-terra", "effort": "medium" }
       }

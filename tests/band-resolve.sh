@@ -122,4 +122,12 @@ out="$("$RESOLVE" --backend codex --band staff --bands-file "$SP/bands.json")" \
   || fail "13: spaces in path failed"
 [[ "$(j "$out" .model)" == "gpt-5.6-sol" ]] || fail "13 model: $out"
 
+# 14. Effort policy on the real config, every stance: astra is medium or low,
+#     sol is high or medium.
+bad="$(jq -r '.routes | to_entries[] | .key as $s | .value.codex // {} | to_entries[]
+  | select((.value.model | endswith("-astra")) and ([.value.effort] | inside(["medium","low"]) | not)
+      or (.value.model | endswith("-sol")) and ([.value.effort] | inside(["high","medium"]) | not))
+  | "\($s)/\(.key)=\(.value.model):\(.value.effort)"' "$(dirname "$RESOLVE")/../config/bands.json")"
+[[ -z "$bad" ]] || fail "14 effort policy: $bad"
+
 printf 'PASS: band-resolve.sh\n'
