@@ -24,7 +24,7 @@
   "routes": {
     "balanced": {
       "codex": {
-        "distinguished": { "model": "gpt-6.2-astra",   "effort": "medium"   },
+        "distinguished": { "model": "gpt-6.3-astra",   "effort": "medium"   },
         "staff":         { "model": "gpt-6.2-sol",     "effort": "high"   },
         "senior":        { "model": "gpt-6.1-terra", "effort": "medium" },
         "engineer":      { "model": "gpt-6-luna",    "effort": "low"    }
@@ -40,7 +40,7 @@
 
     "cost_first": {
       "codex": {
-        "distinguished": { "model": "gpt-6.2-astra",   "effort": "low" },
+        "distinguished": { "model": "gpt-6.3-astra",   "effort": "low" },
         "staff":         { "model": "gpt-6.2-sol",     "effort": "medium" },
         "senior":        { "model": "gpt-6.1-terra", "effort": "low"    }
       }
@@ -48,8 +48,8 @@
 
     "capability_first": {
       "codex": {
-        "distinguished": { "model": "gpt-6.2-astra",   "effort": "medium" },
-        "staff":         { "model": "gpt-6.2-astra",   "effort": "medium" },
+        "distinguished": { "model": "gpt-6.3-astra",   "effort": "medium" },
+        "staff":         { "model": "gpt-6.3-astra",   "effort": "medium" },
         "senior":        { "model": "gpt-6.2-sol",     "effort": "high" },
         "engineer":      { "model": "gpt-6.1-terra", "effort": "medium" }
       }
