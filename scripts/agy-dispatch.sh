@@ -58,7 +58,7 @@ done
 if ! catalog="$("$AGY_BIN" models 2>/dev/null)"; then
   die "could not read agy catalog ('$AGY_BIN models' failed)" 3
 fi
-if ! awk '{print $1}' <<<"$catalog" | grep -Fxq "$model"; then
+if ! grep -Fxq "$model" < <(awk '{print $1}' <<<"$catalog"); then
   die "model '$model' not in agy catalog (run '$AGY_BIN models')" 3
 fi
 

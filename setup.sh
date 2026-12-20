@@ -674,7 +674,7 @@ if [[ -f "$PLUGINS_FILE" ]] && command -v claude &>/dev/null; then
     [[ "$line" =~ ^# ]] && continue
     [[ -z "$line" ]]    && continue
     plugin_id="$line"
-    if echo "$installed_list" | grep -qF "$plugin_id"; then
+    if grep -qF "$plugin_id" <<<"$installed_list"; then
       SKIPPED+=("$plugin_id (plugin already installed)")
     else
       if claude plugin install "$plugin_id" &>/dev/null; then
