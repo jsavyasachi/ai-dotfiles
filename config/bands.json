@@ -30,11 +30,11 @@
         "engineer":      { "model": "gpt-6-luna",    "effort": "low"    }
       },
       "agy": {
-        "senior":   { "model": "gemini-4-hydrogen-xhigh"   },
-        "engineer": { "model": "gemini-4-hydrogen-high" },
-        "mid":      { "model": "gemini-4-hydrogen-medium" },
-        "intern":   { "model": "gemini-4-hydrogen-low"  },
-        "layman":   { "model": "gemini-4-hydrogen-low"   }
+        "senior":   { "model": "gemini-helium-xhigh"   },
+        "engineer": { "model": "gemini-helium-high" },
+        "mid":      { "model": "gemini-helium-medium" },
+        "intern":   { "model": "gemini-helium-low"  },
+        "layman":   { "model": "gemini-helium-low"   }
       }
     },
 

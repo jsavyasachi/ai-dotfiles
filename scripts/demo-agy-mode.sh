@@ -8,7 +8,7 @@
 # Usage: bash scripts/demo-agy-mode.sh
 set -uo pipefail
 
-MODEL=gemini-4-hydrogen-low
+MODEL=gemini-helium-low
 T="$(mktemp -d /tmp/agy-mode-demo-XXXXXX)"
 trap 'rm -rf "$T"' EXIT
 

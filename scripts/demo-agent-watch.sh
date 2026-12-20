@@ -15,13 +15,13 @@ cd "$REPO_ROOT"
 # allow-rule, so the prompt insists on separate invocations.
 agy --print "Run wc -l README.md as one shell command. Then, as a separate
 shell command, run wc -l setup.sh. Do not combine them. Then reply DONE." \
-  --model gemini-4-hydrogen-low \
+  --model gemini-helium-low \
   --output-format stream-json \
   --print-timeout 5m \
   > "$LOG" 2>/dev/null &
 dispatch=$!
 
-python3 "$REPO_ROOT/scripts/agent-watch.py" "$LOG" --tool agy --model gemini-4-hydrogen-low
+python3 "$REPO_ROOT/scripts/agent-watch.py" "$LOG" --tool agy --model gemini-helium-low
 wait "$dispatch" 2>/dev/null
 
 echo
